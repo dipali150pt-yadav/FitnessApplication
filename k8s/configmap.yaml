@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fitness-config
+  namespace: fitness-app
+data:
+  EUREKA_URI: "http://eureka-service:8761/eureka/"
+  POSTGRES_HOST: "postgres-service"
+  POSTGRES_PORT: "5432"
+  MYSQL_HOST: "mysql-service"
+  MYSQL_PORT: "3306"
+  RABBITMQ_HOST: "rabbitmq-service"
+  RABBITMQ_PORT: "5672"
