@@ -59,8 +59,8 @@ Create a `.env` file in the root directory:
 ```env
 GEMINI_API_KEY=your_gemini_api_key
 KEYCLOAK_CLIENT_SECRET=your_keycloak_secret
-POSTGRES_PASSWORD=pass123
-MYSQL_PASSWORD=pass123
+POSTGRES_PASSWORD=your_password
+MYSQL_PASSWORD=your_password
 RABBITMQ_PASSWORD=guest
 ```
 
